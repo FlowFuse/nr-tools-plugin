@@ -36,7 +36,7 @@
         "cssnano": "^5.1.14",
         "eslint": "^8.25.0",
         "eslint-config-standard": "^17.0.0",
-        "eslint-plugin-html": "7.1.0",
+        "eslint-plugin-html": "8.2.1",
         "fast-glob": "^3.2.12",
         "rollup": "^3.2.5",
         "rollup-plugin-copy": "^3.4.0",
