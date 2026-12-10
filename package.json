@@ -33,7 +33,7 @@
     },
     "devDependencies": {
         "@rollup/plugin-terser": "^0.1.0",
-        "cssnano": "^5.1.14",
+        "cssnano": "^10.0.1",
         "eslint": "^8.25.0",
         "eslint-config-standard": "^17.0.0",
         "eslint-plugin-html": "7.1.0",
